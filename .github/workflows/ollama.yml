@@ -1,0 +1,24 @@
+name: Verify local Ollama
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  ollama:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements.txt
+      - name: Start a loopback Ollama server and pull the public model
+        run: |
+          docker run -d --name policylens-ollama -e OLLAMA_NO_CLOUD=1 -p 127.0.0.1:11434:11434 ollama/ollama:0.40.21
+          curl --fail --silent --show-error --retry 12 --retry-connrefused http://127.0.0.1:11434/api/version
+          docker exec policylens-ollama ollama pull qwen2.5:3b
+      - name: Evaluate the prompt against the public PDF samples
+        run: |
+          python evaluate.py --model qwen2.5:3b > ollama-report.json
+          cat ollama-report.json
+          python -c 'import json; print(json.dumps(json.load(open("ollama-report.json"))["summary"], indent=2))' >> "$GITHUB_STEP_SUMMARY"
