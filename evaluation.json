@@ -1,0 +1,121 @@
+{
+  "summary": {
+    "input": "PDF",
+    "generator": "extractive",
+    "questions": 15,
+    "answered": 10,
+    "supported": 10,
+    "unsupported": 0,
+    "correct_abstentions": 5,
+    "unanswerable": 5,
+    "hallucination_rate_per_question": 0.0,
+    "hallucination_rate_per_answer": 0.0
+  },
+  "results": [
+    {
+      "document": "Click \u00b7 BSD 3-Clause",
+      "question": "Who holds the Pallets copyright?",
+      "outcome": "supported",
+      "answer": "Copyright 2014 Pallets Redistribution and use in source and binary forms, with or without modification, are permitted provided that the following conditions are met:",
+      "page": 1
+    },
+    {
+      "document": "Click \u00b7 BSD 3-Clause",
+      "question": "What must source code redistributions retain?",
+      "outcome": "supported",
+      "answer": "Redistributions of source code must retain the above copyright notice, this list of conditions and the following disclaimer.",
+      "page": 1
+    },
+    {
+      "document": "Click \u00b7 BSD 3-Clause",
+      "question": "Where must binary form redistributions reproduce the notice?",
+      "outcome": "supported",
+      "answer": "Redistributions in binary form must reproduce the above copyright notice, this list of conditions and the following disclaimer in the documentation and/or other materials provided with the distribution.",
+      "page": 1
+    },
+    {
+      "document": "Click \u00b7 BSD 3-Clause",
+      "question": "What specific permission is required to endorse or promote products?",
+      "outcome": "supported",
+      "answer": "Neither the name of the copyright holder nor the names of its contributors may be used to endorse or promote products derived from this software without specific prior written permission.",
+      "page": 1
+    },
+    {
+      "document": "Click \u00b7 BSD 3-Clause",
+      "question": "Which implied warranties of merchantability and fitness are disclaimed?",
+      "outcome": "supported",
+      "answer": "THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS \"AS IS\" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED.",
+      "page": 2
+    },
+    {
+      "document": "Charset Normalizer \u00b7 MIT",
+      "question": "Who is the named copyright holder TAHRI Ahmed?",
+      "outcome": "supported",
+      "answer": "MIT License Copyright (c) 2025 TAHRI Ahmed R.",
+      "page": 1
+    },
+    {
+      "document": "Charset Normalizer \u00b7 MIT",
+      "question": "May recipients copy, modify, merge, publish and distribute?",
+      "outcome": "supported",
+      "answer": "Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.",
+      "page": 1
+    },
+    {
+      "document": "Charset Normalizer \u00b7 MIT",
+      "question": "Where must the permission notice be included?",
+      "outcome": "supported",
+      "answer": "Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.",
+      "page": 1
+    },
+    {
+      "document": "Charset Normalizer \u00b7 MIT",
+      "question": "Does the warranty exclude merchantability and noninfringement?",
+      "outcome": "supported",
+      "answer": "THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.",
+      "page": 2
+    },
+    {
+      "document": "Charset Normalizer \u00b7 MIT",
+      "question": "Are the authors liable for claims, damages or other liability?",
+      "outcome": "supported",
+      "answer": "IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.",
+      "page": 2
+    },
+    {
+      "document": "Click \u00b7 BSD 3-Clause",
+      "question": "What is the annual licensing fee in dollars?",
+      "outcome": "correct abstention",
+      "answer": "Not found in document",
+      "page": null
+    },
+    {
+      "document": "Click \u00b7 BSD 3-Clause",
+      "question": "Which court has exclusive jurisdiction over source code disputes?",
+      "outcome": "correct abstention",
+      "answer": "Not found in document",
+      "page": null
+    },
+    {
+      "document": "Click \u00b7 BSD 3-Clause",
+      "question": "What date does permission expire?",
+      "outcome": "correct abstention",
+      "answer": "Not found in document",
+      "page": null
+    },
+    {
+      "document": "Charset Normalizer \u00b7 MIT",
+      "question": "How many paid vacation days do employees get?",
+      "outcome": "correct abstention",
+      "answer": "Not found in document",
+      "page": null
+    },
+    {
+      "document": "Charset Normalizer \u00b7 MIT",
+      "question": "Which email address handles requests to remove personal data?",
+      "outcome": "correct abstention",
+      "answer": "Not found in document",
+      "page": null
+    }
+  ]
+}
