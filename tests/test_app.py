@@ -1,5 +1,6 @@
 import os
 import unittest
+from pathlib import Path
 from unittest.mock import patch
 
 from streamlit.testing.v1 import AppTest
@@ -8,7 +9,8 @@ from streamlit.testing.v1 import AppTest
 class AppTests(unittest.TestCase):
     @patch.dict(os.environ, {"POLICYLENS_OLLAMA_MODEL": ""})
     def test_chat_citation_abstention_and_reset(self):
-        app = AppTest.from_file("app.py").run()
+        script = Path(__file__).resolve().parents[1] / "app.py"
+        app = AppTest.from_file(str(script)).run()
         self.assertFalse(app.exception)
         app.chat_input[0].set_value("What must source code redistributions retain?").run()
         self.assertFalse(app.exception)
